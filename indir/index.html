@@ -61,9 +61,6 @@ h1 b{color:var(--mercan);font-weight:800}
 .dugme:hover{background:#b3322c}.dugme:active{transform:scale(.98)}
 a:focus-visible{outline:.2rem solid var(--murekkep);outline-offset:.2rem}
 .not{margin:.75rem auto 0;max-width:27rem;font-size:.9375rem;text-wrap:balance}
-.yardim{margin:.8rem auto 0;max-width:26rem;padding:.8rem 1rem;border-radius:1rem;background:#ffe9b0;font-size:1rem;text-align:left}
-.yardim[hidden]{display:none}
-.nokta{display:inline-block;width:1.35em;height:.8em;vertical-align:-.02em}
 .gizlilik{display:inline-block;margin-top:.55rem;padding:.35rem;font-size:.875rem;color:#6b5c50;text-underline-offset:.2em}
 @media (max-height:620px){.manzara{min-height:17.5rem}.tren{width:min(44vw,11rem)}.tabela{width:min(80vw,20rem)}.manzara{margin-top:.7rem}}
 @media (min-width:700px){.tabela{width:30rem}.tren{width:18rem}.manzara{min-height:28rem}}
@@ -93,20 +90,8 @@ a:focus-visible{outline:.2rem solid var(--murekkep);outline-offset:.2rem}
 </main>
 <div class="eylem">
   <a class="dugme" id="indir" href="https://apps.apple.com/app/apple-store/id6809224833?pt=129396408&amp;ct=meta_a&amp;mt=8"><span>App Store’da ücretsiz indir</span></a>
-  <p class="yardim" id="yardim" role="status" hidden><strong>App Store açılmadı mı?</strong> Ekranın köşesindeki
-    <svg class="nokta" viewBox="0 0 27 16" role="img" aria-label="üç nokta"><g fill="currentColor"><circle cx="4" cy="8" r="3"/><circle cx="13.500" cy="8" r="3"/><circle cx="23" cy="8" r="3"/></g></svg>
-    simgesine dokun, “tarayıcıda aç”ı seç, sonra düğmeye yeniden bas.</p>
-  <p class="not">Evcil Hayvanlar ücretsiz, diğer 9 kategori tek ödeme. Abonelik yok, reklam yok.</p>
+  <p class="not">Evcil Hayvanlar ücretsiz. Diğer 9 kategori tek seferlik ödemeyle açılır, abonelik yok.</p>
   <a class="gizlilik" href="../">Gizlilik ve iletişim</a>
 </div>
-<script>
-// Instagram'ın iPhone'daki tarayıcısı App Store bağlantısını bazen sessizce
-// yutuyor. Dokunuştan sonra sayfa hâlâ görünüyorsa elle açma yolu gösterilir.
-document.getElementById('indir').addEventListener('click',function(){
-  setTimeout(function(){
-    if(document.visibilityState==='visible')document.getElementById('yardim').hidden=false;
-  },2000);
-});
-</script>
 </body>
 </html>
